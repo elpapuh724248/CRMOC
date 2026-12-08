@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+@import 'tailwindcss';
+
+@theme inline {
+  --color-background: #FEEAEB;
+  --color-foreground: #2D1B1E;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #2D1B1E;
+  --color-primary: #E8526A;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #FDD5D8;
+  --color-secondary-foreground: #2D1B1E;
+  --color-muted: #FCF0F1;
+  --color-muted-foreground: #9B6B70;
+  --color-accent: #F8A5B0;
+  --color-accent-foreground: #2D1B1E;
+  --color-border: #F5C8CC;
+  --color-ring: #E8526A;
+  --font-sans: 'Nunito', sans-serif;
+  --radius: 1rem;
+}
+
+* {
+  font-family: var(--font-sans);
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #FEEAEB;
+  color: #2D1B1E;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #F5C8CC;
+  border-radius: 3px;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #E8526A;
+  box-shadow: 0 0 0 3px rgba(232, 82, 106, 0.15);
+}

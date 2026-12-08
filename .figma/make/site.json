@@ -1,0 +1,10 @@
+{
+  "description": "This user-friendly CRM web application features an interactive central area for both users and vendors, facilitating seamless form creation and management.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
